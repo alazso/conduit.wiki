@@ -42,7 +42,7 @@ examples/                Reference plugins: shop, points, per-action fees, multi
 
 ## Versioning
 
-- Group `so.alaz.conduit`, current version `0.2.3` (pre-1.0).
+- Group `so.alaz.conduit`, current version `v0.3.1-beta` (pre-1.0).
 - API version constant: `Conduit.API_VERSION` (`"1.0"`). Providers declare a minimum via `Economy.requiredApiVersion()`; the registry rejects providers that require a newer API than the running runtime.
 - Pre-1.0, the core contract is stabilizing. Anything annotated `@ApiStatus.Experimental` may change before 1.0.
 
