@@ -6,7 +6,7 @@ This guide is for plugin developers porting a Vault **consumer** (a plugin that 
 
 ## Mental model shift
 
-| Vault assumption | Conduit reality |
+| Vault | Conduit |
 |---|---|
 | Synchronous: results return immediately | Async: results arrive via `CompletableFuture` |
 | `double` money | `BigDecimal` money |
@@ -38,7 +38,7 @@ dependencies:
 ```kotlin
 // build.gradle.kts
 dependencies {
-    compileOnly("so.alaz.conduit:conduit-api:0.2.3")
+    compileOnly("so.alaz.conduit:conduit-api:0.3.1-beta")
 }
 ```
 
