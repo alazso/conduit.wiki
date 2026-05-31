@@ -21,7 +21,7 @@ Consumers depend only on `conduit-api`. Providers implement it. Neither imports 
 
 ## Async by default
 
-Every operation that could touch storage returns a `CompletableFuture`. There is no blocking convenience method, on purpose: a synchronous facade is how Vault ended up freezing the main thread on database calls.
+Every operation that could touch storage returns a `CompletableFuture`. There is no blocking convenience method, on purpose:
 
 ```java
 economy.deposit(uuid, new BigDecimal("100.00"), "reward")
