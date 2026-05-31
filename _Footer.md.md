@@ -1,0 +1,1 @@
+Conduit is a modern Economy abstraction for Minecraft (Paper/Folia, Java 25). Released under the [MIT License](https://github.com/alazso/Conduit/blob/main/LICENSE). · [Docs](https://alaz.so/conduit/docs) · [Developer Guide](https://alaz.so/conduit/developers) · [GitHub](https://github.com/alazso/Conduit)
